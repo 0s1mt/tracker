@@ -1,27 +1,90 @@
 {
-  "new_incidents": 216,
-  "alerts": 67,
+  "new_incidents": 273,
+  "alerts": 77,
   "telegram_sent": 0,
   "new_identity_matches": [
     {
       "username": [
-        "Louis Vuitton Travel"
+        "Opay"
       ],
       "forums": [
-        "leetforums",
+        "bdfclub",
+        "mmgp"
+      ]
+    },
+    {
+      "username": [
+        "freon_mr777"
+      ],
+      "forums": [
+        "bdfclub",
+        "forumteam.top"
+      ]
+    },
+    {
+      "username": [
+        "liamtkk"
+      ],
+      "forums": [
+        "breachforums",
+        "leakforum.io"
+      ]
+    },
+    {
+      "username": [
+        "ratul0ratul0"
+      ],
+      "forums": [
+        "breachforums",
+        "breachforums-leads"
+      ]
+    },
+    {
+      "username": [
+        "homonir"
+      ],
+      "forums": [
+        "breachforums",
+        "breachforums-leads"
+      ]
+    },
+    {
+      "username": [
+        "byt0x"
+      ],
+      "forums": [
+        "leakforum.io",
+        "voided"
+      ]
+    },
+    {
+      "username": [
+        "str1ke"
+      ],
+      "forums": [
+        "dublikat",
+        "probiv"
+      ]
+    },
+    {
+      "username": [
+        "NEXUS_IT"
+      ],
+      "forums": [
+        "dublikat",
         "probiv"
       ]
     }
   ],
   "newly_dead_forums": [],
-  "stats_forums_found": 10,
+  "stats_forums_found": 12,
   "health_report": [
     {
       "name": "cardinggame",
       "homepage": "https://cardinggame.site",
       "status": "unreachable",
-      "consecutive_failures": 62,
-      "last_checked_at": "2026-12-13T22:59:56.436731+00:00",
+      "consecutive_failures": 63,
+      "last_checked_at": "2026-12-14T10:40:28.930443+00:00",
       "last_success_at": null,
       "last_http_status": null,
       "last_error": "HTTPSConnectionPool(host='cardinggame.site', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='cardinggame.site', port=443): Failed to resolve 'cardingg"
@@ -30,8 +93,8 @@
       "name": "sinister.ly",
       "homepage": "https://sinister.ly",
       "status": "unreachable",
-      "consecutive_failures": 62,
-      "last_checked_at": "2026-12-13T22:59:54.120014+00:00",
+      "consecutive_failures": 63,
+      "last_checked_at": "2026-12-14T10:40:27.190445+00:00",
       "last_success_at": null,
       "last_http_status": null,
       "last_error": "HTTPSConnectionPool(host='sinister.ly', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='sinister.ly', port=443): Failed to resolve 'sinister.ly' ([Err"
@@ -40,8 +103,8 @@
       "name": "spear",
       "homepage": "https://spear.cx",
       "status": "unreachable",
-      "consecutive_failures": 60,
-      "last_checked_at": "2026-12-13T22:59:55.422711+00:00",
+      "consecutive_failures": 61,
+      "last_checked_at": "2026-12-14T10:40:28.252981+00:00",
       "last_success_at": "2026-11-11T07:13:56.429582+00:00",
       "last_http_status": null,
       "last_error": "HTTPSConnectionPool(host='spear.cx', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='spear.cx', port=443): Failed to resolve 'spear.cx' ([Errno -2] Na"
@@ -50,8 +113,8 @@
       "name": "ascarding",
       "homepage": "https://ascarding.com",
       "status": "unreachable",
-      "consecutive_failures": 24,
-      "last_checked_at": "2026-12-13T22:59:55.875721+00:00",
+      "consecutive_failures": 25,
+      "last_checked_at": "2026-12-14T10:40:28.466518+00:00",
       "last_success_at": "2026-11-30T10:25:33.712668+00:00",
       "last_http_status": null,
       "last_error": "HTTPSConnectionPool(host='ascarding.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-"
@@ -60,8 +123,8 @@
       "name": "darkforums",
       "homepage": "https://darkforums.as",
       "status": "unreachable",
-      "consecutive_failures": 10,
-      "last_checked_at": "2026-12-13T22:59:54.603291+00:00",
+      "consecutive_failures": 11,
+      "last_checked_at": "2026-12-14T10:40:27.756276+00:00",
       "last_success_at": "2026-12-07T03:13:41.130774+00:00",
       "last_http_status": null,
       "last_error": "HTTPSConnectionPool(host='darkforums.as', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='darkforums.as', port=443): Failed to resolve 'darkforums.as'"
@@ -70,8 +133,8 @@
       "name": "darkforums-leads",
       "homepage": "https://darkforums.as/Forum-Leads-Market",
       "status": "unreachable",
-      "consecutive_failures": 10,
-      "last_checked_at": "2026-12-13T22:59:54.764845+00:00",
+      "consecutive_failures": 11,
+      "last_checked_at": "2026-12-14T10:40:27.802253+00:00",
       "last_success_at": "2026-12-07T03:13:41.210226+00:00",
       "last_http_status": null,
       "last_error": "HTTPSConnectionPool(host='darkforums.as', port=443): Max retries exceeded with url: /Forum-Leads-Market (Caused by NameResolutionError(\"HTTPSConnection(host='darkforums.as', port=443): Failed to resol"
@@ -80,8 +143,8 @@
       "name": "bhcforums",
       "homepage": "https://bhcforums.cc",
       "status": "unreachable",
-      "consecutive_failures": 5,
-      "last_checked_at": "2026-12-13T22:59:54.121602+00:00",
+      "consecutive_failures": 6,
+      "last_checked_at": "2026-12-14T10:40:27.191891+00:00",
       "last_success_at": "2026-12-10T02:24:38.744769+00:00",
       "last_http_status": null,
       "last_error": "HTTPSConnectionPool(host='bhcforums.cc', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='bhcforums.cc', port=443): Failed to resolve 'bhcforums.cc' (["
@@ -90,8 +153,8 @@
       "name": "blackbones",
       "homepage": "https://blackbones.cc",
       "status": "unreachable",
-      "consecutive_failures": 1,
-      "last_checked_at": "2026-12-13T22:59:54.877646+00:00",
+      "consecutive_failures": 2,
+      "last_checked_at": "2026-12-14T10:40:27.803905+00:00",
       "last_success_at": "2026-12-13T07:13:39.648742+00:00",
       "last_http_status": null,
       "last_error": "HTTPSConnectionPool(host='blackbones.cc', port=443): Read timed out. (read timeout=10)"
@@ -101,8 +164,8 @@
       "homepage": "https://0x00sec.org",
       "status": "up",
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-13T22:59:56.857248+00:00",
-      "last_success_at": "2026-12-13T22:59:56.857248+00:00",
+      "last_checked_at": "2026-12-14T10:40:29.365554+00:00",
+      "last_success_at": "2026-12-14T10:40:29.365554+00:00",
       "last_http_status": 403,
       "last_error": null
     },
@@ -111,8 +174,8 @@
       "homepage": "https://forum.antichat.io",
       "status": "up",
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-13T22:59:56.506749+00:00",
-      "last_success_at": "2026-12-13T22:59:56.506749+00:00",
+      "last_checked_at": "2026-12-14T10:40:29.041317+00:00",
+      "last_success_at": "2026-12-14T10:40:29.041317+00:00",
       "last_http_status": 200,
       "last_error": null
     },
@@ -121,8 +184,8 @@
       "homepage": "https://bdfclub.com",
       "status": "up",
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-13T22:59:54.120933+00:00",
-      "last_success_at": "2026-12-13T22:59:54.120933+00:00",
+      "last_checked_at": "2026-12-14T10:40:27.191222+00:00",
+      "last_success_at": "2026-12-14T10:40:27.191222+00:00",
       "last_http_status": 200,
       "last_error": null
     },
@@ -131,8 +194,8 @@
       "homepage": "https://blackhatpakistan.net",
       "status": "up",
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-13T22:59:54.946183+00:00",
-      "last_success_at": "2026-12-13T22:59:54.946183+00:00",
+      "last_checked_at": "2026-12-14T10:40:27.848800+00:00",
+      "last_success_at": "2026-12-14T10:40:27.848800+00:00",
       "last_http_status": 200,
       "last_error": null
     },
@@ -141,9 +204,9 @@
       "homepage": "https://bf.st",
       "status": "up",
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-13T22:59:54.308181+00:00",
-      "last_success_at": "2026-12-13T22:59:54.308181+00:00",
-      "last_http_status": 403,
+      "last_checked_at": "2026-12-14T10:40:27.687767+00:00",
+      "last_success_at": "2026-12-14T10:40:27.687767+00:00",
+      "last_http_status": 200,
       "last_error": null
     },
     {
@@ -151,9 +214,9 @@
       "homepage": "https://bf.st/Forum-Leads-Market",
       "status": "up",
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-13T22:59:54.703582+00:00",
-      "last_success_at": "2026-12-13T22:59:54.703582+00:00",
-      "last_http_status": 403,
+      "last_checked_at": "2026-12-14T10:40:27.763625+00:00",
+      "last_success_at": "2026-12-14T10:40:27.763625+00:00",
+      "last_http_status": 200,
       "last_error": null
     },
     {
@@ -161,8 +224,8 @@
       "homepage": "https://carders.biz",
       "status": "up",
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-13T22:59:54.122317+00:00",
-      "last_success_at": "2026-12-13T22:59:54.122317+00:00",
+      "last_checked_at": "2026-12-14T10:40:27.192371+00:00",
+      "last_success_at": "2026-12-14T10:40:27.192371+00:00",
       "last_http_status": 200,
       "last_error": null
     },
@@ -171,8 +234,8 @@
       "homepage": "https://cardforum.cc",
       "status": "up",
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-13T22:59:57.066883+00:00",
-      "last_success_at": "2026-12-13T22:59:57.066883+00:00",
+      "last_checked_at": "2026-12-14T10:40:29.447626+00:00",
+      "last_success_at": "2026-12-14T10:40:29.447626+00:00",
       "last_http_status": 200,
       "last_error": null
     },
@@ -181,8 +244,8 @@
       "homepage": "https://carding.pw",
       "status": "up",
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-13T22:59:56.261134+00:00",
-      "last_success_at": "2026-12-13T22:59:56.261134+00:00",
+      "last_checked_at": "2026-12-14T10:40:28.831249+00:00",
+      "last_success_at": "2026-12-14T10:40:28.831249+00:00",
       "last_http_status": 200,
       "last_error": null
     },
@@ -191,8 +254,8 @@
       "homepage": "https://darknetarmy.st",
       "status": "up",
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-13T22:59:56.180414+00:00",
-      "last_success_at": "2026-12-13T22:59:56.180414+00:00",
+      "last_checked_at": "2026-12-14T10:40:28.727250+00:00",
+      "last_success_at": "2026-12-14T10:40:28.727250+00:00",
       "last_http_status": 200,
       "last_error": null
     },
@@ -201,8 +264,8 @@
       "homepage": "https://darkwebmafias.net",
       "status": "up",
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-13T22:59:56.478297+00:00",
-      "last_success_at": "2026-12-13T22:59:56.478297+00:00",
+      "last_checked_at": "2026-12-14T10:40:28.940871+00:00",
+      "last_success_at": "2026-12-14T10:40:28.940871+00:00",
       "last_http_status": 200,
       "last_error": null
     },
@@ -211,9 +274,9 @@
       "homepage": "https://at.dublikat.club",
       "status": "up",
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-13T22:59:57.069223+00:00",
-      "last_success_at": "2026-12-13T22:59:57.069223+00:00",
-      "last_http_status": 403,
+      "last_checked_at": "2026-12-14T10:40:29.498620+00:00",
+      "last_success_at": "2026-12-14T10:40:29.498620+00:00",
+      "last_http_status": 200,
       "last_error": null
     },
     {
@@ -221,8 +284,8 @@
       "homepage": "https://forumteam.top",
       "status": "up",
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-13T22:59:55.210730+00:00",
-      "last_success_at": "2026-12-13T22:59:55.210730+00:00",
+      "last_checked_at": "2026-12-14T10:40:27.887635+00:00",
+      "last_success_at": "2026-12-14T10:40:27.887635+00:00",
       "last_http_status": 200,
       "last_error": null
     },
@@ -231,8 +294,8 @@
       "homepage": "https://leakforum.io",
       "status": "up",
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-13T22:59:54.292425+00:00",
-      "last_success_at": "2026-12-13T22:59:54.292425+00:00",
+      "last_checked_at": "2026-12-14T10:40:27.387139+00:00",
+      "last_success_at": "2026-12-14T10:40:27.387139+00:00",
       "last_http_status": 200,
       "last_error": null
     },
@@ -241,8 +304,8 @@
       "homepage": "https://leetforums.cc",
       "status": "up",
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-13T22:59:54.123080+00:00",
-      "last_success_at": "2026-12-13T22:59:54.123080+00:00",
+      "last_checked_at": "2026-12-14T10:40:27.192920+00:00",
+      "last_success_at": "2026-12-14T10:40:27.192920+00:00",
       "last_http_status": 200,
       "last_error": null
     },
@@ -251,8 +314,8 @@
       "homepage": "https://mmgp.com",
       "status": "up",
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-13T22:59:54.123771+00:00",
-      "last_success_at": "2026-12-13T22:59:54.123771+00:00",
+      "last_checked_at": "2026-12-14T10:40:27.193385+00:00",
+      "last_success_at": "2026-12-14T10:40:27.193385+00:00",
       "last_http_status": 200,
       "last_error": null
     },
@@ -261,8 +324,8 @@
       "homepage": "https://niflheim.world",
       "status": "up",
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-13T22:59:55.214529+00:00",
-      "last_success_at": "2026-12-13T22:59:55.214529+00:00",
+      "last_checked_at": "2026-12-14T10:40:28.023676+00:00",
+      "last_success_at": "2026-12-14T10:40:28.023676+00:00",
       "last_http_status": 200,
       "last_error": null
     },
@@ -271,8 +334,8 @@
       "homepage": "https://www.nodo313.net",
       "status": "up",
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-13T22:59:55.329924+00:00",
-      "last_success_at": "2026-12-13T22:59:55.329924+00:00",
+      "last_checked_at": "2026-12-14T10:40:28.178956+00:00",
+      "last_success_at": "2026-12-14T10:40:28.178956+00:00",
       "last_http_status": 403,
       "last_error": null
     },
@@ -281,8 +344,8 @@
       "homepage": "https://nulledbb.com",
       "status": "up",
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-13T22:59:56.873495+00:00",
-      "last_success_at": "2026-12-13T22:59:56.873495+00:00",
+      "last_checked_at": "2026-12-14T10:40:29.420774+00:00",
+      "last_success_at": "2026-12-14T10:40:29.420774+00:00",
       "last_http_status": 200,
       "last_error": null
     },
@@ -291,9 +354,9 @@
       "homepage": "https://patched.to/Forum-refunding-services",
       "status": "up",
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-13T22:59:57.156100+00:00",
-      "last_success_at": "2026-12-13T22:59:57.156100+00:00",
-      "last_http_status": 200,
+      "last_checked_at": "2026-12-14T10:40:29.543383+00:00",
+      "last_success_at": "2026-12-14T10:40:29.543383+00:00",
+      "last_http_status": 403,
       "last_error": null
     },
     {
@@ -301,9 +364,9 @@
       "homepage": "https://piratebuhta.pw",
       "status": "up",
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-13T22:59:55.389849+00:00",
-      "last_success_at": "2026-12-13T22:59:55.389849+00:00",
-      "last_http_status": 404,
+      "last_checked_at": "2026-12-14T10:40:28.231798+00:00",
+      "last_success_at": "2026-12-14T10:40:28.231798+00:00",
+      "last_http_status": 200,
       "last_error": null
     },
     {
@@ -311,8 +374,8 @@
       "homepage": "https://probiv.one",
       "status": "up",
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-13T22:59:54.161255+00:00",
-      "last_success_at": "2026-12-13T22:59:54.161255+00:00",
+      "last_checked_at": "2026-12-14T10:40:27.198569+00:00",
+      "last_success_at": "2026-12-14T10:40:27.198569+00:00",
       "last_http_status": 403,
       "last_error": null
     },
@@ -321,8 +384,8 @@
       "homepage": "https://pwnforums.st/",
       "status": "up",
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-13T22:59:57.163541+00:00",
-      "last_success_at": "2026-12-13T22:59:57.163541+00:00",
+      "last_checked_at": "2026-12-14T10:40:29.585363+00:00",
+      "last_success_at": "2026-12-14T10:40:29.585363+00:00",
       "last_http_status": 403,
       "last_error": null
     },
@@ -331,8 +394,8 @@
       "homepage": "https://spyhackerz.org",
       "status": "up",
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-13T22:59:54.119169+00:00",
-      "last_success_at": "2026-12-13T22:59:54.119169+00:00",
+      "last_checked_at": "2026-12-14T10:40:27.189748+00:00",
+      "last_success_at": "2026-12-14T10:40:27.189748+00:00",
       "last_http_status": 200,
       "last_error": null
     },
@@ -341,8 +404,8 @@
       "homepage": "https://www.toolbase.bz",
       "status": "up",
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-13T22:59:55.470462+00:00",
-      "last_success_at": "2026-12-13T22:59:55.470462+00:00",
+      "last_checked_at": "2026-12-14T10:40:28.258443+00:00",
+      "last_success_at": "2026-12-14T10:40:28.258443+00:00",
       "last_http_status": 200,
       "last_error": null
     },
@@ -351,9 +414,9 @@
       "homepage": "https://www.turkhackteam.org",
       "status": "up",
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-13T22:59:54.118354+00:00",
-      "last_success_at": "2026-12-13T22:59:54.118354+00:00",
-      "last_http_status": 403,
+      "last_checked_at": "2026-12-14T10:40:27.188950+00:00",
+      "last_success_at": "2026-12-14T10:40:27.188950+00:00",
+      "last_http_status": 200,
       "last_error": null
     },
     {
@@ -361,8 +424,8 @@
       "homepage": "https://validmarket.io",
       "status": "up",
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-13T22:59:56.375773+00:00",
-      "last_success_at": "2026-12-13T22:59:56.375773+00:00",
+      "last_checked_at": "2026-12-14T10:40:28.927739+00:00",
+      "last_success_at": "2026-12-14T10:40:28.927739+00:00",
       "last_http_status": 200,
       "last_error": null
     },
@@ -371,8 +434,8 @@
       "homepage": "https://voided.to",
       "status": "up",
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-13T22:59:57.003689+00:00",
-      "last_success_at": "2026-12-13T22:59:57.003689+00:00",
+      "last_checked_at": "2026-12-14T10:40:29.435875+00:00",
+      "last_success_at": "2026-12-14T10:40:29.435875+00:00",
       "last_http_status": 200,
       "last_error": null
     },
@@ -381,8 +444,8 @@
       "homepage": "https://warriors.to",
       "status": "up",
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-13T22:59:55.517615+00:00",
-      "last_success_at": "2026-12-13T22:59:55.517615+00:00",
+      "last_checked_at": "2026-12-14T10:40:28.352047+00:00",
+      "last_success_at": "2026-12-14T10:40:28.352047+00:00",
       "last_http_status": 200,
       "last_error": null
     },
@@ -391,13 +454,94 @@
       "homepage": "https://xreactor.org",
       "status": "up",
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-13T22:59:54.269928+00:00",
-      "last_success_at": "2026-12-13T22:59:54.269928+00:00",
+      "last_checked_at": "2026-12-14T10:40:27.251205+00:00",
+      "last_success_at": "2026-12-14T10:40:27.251205+00:00",
       "last_http_status": 200,
       "last_error": null
     }
   ],
   "identity_matches": [
+    {
+      "username": [
+        "Opay"
+      ],
+      "forums": [
+        "bdfclub",
+        "mmgp"
+      ],
+      "first_matched_at": "2026-12-14T10:25:26.196218+00:00"
+    },
+    {
+      "username": [
+        "freon_mr777"
+      ],
+      "forums": [
+        "bdfclub",
+        "dublikat",
+        "forumteam.top"
+      ],
+      "first_matched_at": "2026-12-14T10:25:26.196218+00:00"
+    },
+    {
+      "username": [
+        "liamtkk"
+      ],
+      "forums": [
+        "breachforums",
+        "leakforum.io"
+      ],
+      "first_matched_at": "2026-12-14T10:25:26.196218+00:00"
+    },
+    {
+      "username": [
+        "ratul0ratul0"
+      ],
+      "forums": [
+        "breachforums",
+        "breachforums-leads"
+      ],
+      "first_matched_at": "2026-12-14T10:25:26.196218+00:00"
+    },
+    {
+      "username": [
+        "homonir"
+      ],
+      "forums": [
+        "breachforums",
+        "breachforums-leads"
+      ],
+      "first_matched_at": "2026-12-14T10:25:26.196218+00:00"
+    },
+    {
+      "username": [
+        "byt0x"
+      ],
+      "forums": [
+        "leakforum.io",
+        "voided"
+      ],
+      "first_matched_at": "2026-12-14T10:25:26.196218+00:00"
+    },
+    {
+      "username": [
+        "str1ke"
+      ],
+      "forums": [
+        "dublikat",
+        "probiv"
+      ],
+      "first_matched_at": "2026-12-14T10:25:26.196218+00:00"
+    },
+    {
+      "username": [
+        "NEXUS_IT"
+      ],
+      "forums": [
+        "dublikat",
+        "probiv"
+      ],
+      "first_matched_at": "2026-12-14T10:25:26.196218+00:00"
+    },
     {
       "username": [
         "Louis Vuitton Travel"
@@ -3004,6 +3148,7 @@
       "forums": [
         "ascarding",
         "blackbones",
+        "darknetarmy",
         "leetforums",
         "warriors"
       ],
@@ -3940,81 +4085,89 @@
     }
   ],
   "stats_snapshots": {
-    "turkhackteam": null,
     "bhcforums": null,
-    "probiv": null,
     "sinister.ly": null,
-    "breachforums": null,
-    "darkforums": null,
-    "breachforums-leads": null,
+    "probiv": null,
+    "leetforums": null,
     "mmgp": {
       "threads": 740955,
-      "messages": 17509777,
+      "messages": 17509806,
       "members": 406761
     },
-    "spyhackerz": null,
+    "darkforums": null,
     "carders.biz": {
       "threads": 14178,
-      "messages": 62514,
-      "members": 65697
+      "messages": 62517,
+      "members": 65699
     },
     "darkforums-leads": null,
-    "xreactor": null,
+    "spyhackerz": null,
+    "turkhackteam": {
+      "threads": 1465817,
+      "messages": 7944968,
+      "members": 928354
+    },
     "leakforum.io": null,
+    "breachforums-leads": null,
+    "xreactor": null,
     "nodo313": null,
-    "piratebuhta": null,
     "spear": null,
-    "leetforums": {
-      "threads": 17749,
-      "messages": 38194,
-      "members": 106869
+    "bdfclub": {
+      "threads": 154705,
+      "messages": 331139,
+      "members": 74552
     },
     "forumteam.top": {
-      "threads": 73920,
-      "messages": 276605,
-      "members": 164373
+      "threads": 73927,
+      "messages": 276615,
+      "members": 164390
+    },
+    "breachforums": null,
+    "niflheim": {
+      "threads": 182015,
+      "messages": 418907,
+      "members": 64922
     },
     "warriors": null,
-    "niflheim": {
-      "threads": 181978,
-      "messages": 418823,
-      "members": 64901
-    },
-    "toolbase": null,
     "ascarding": null,
+    "piratebuhta": {
+      "threads": 39176,
+      "messages": 303588,
+      "members": 187096
+    },
     "cardinggame": null,
+    "toolbase": null,
     "antichat": null,
     "0x00sec": null,
-    "bdfclub": {
-      "threads": 154690,
-      "messages": 331085,
-      "members": 74545
-    },
     "validmarket": {
       "threads": 10782,
-      "messages": 28530,
-      "members": 65971
+      "messages": 28535,
+      "members": 65976
     },
     "carding.pw": null,
-    "dublikat": null,
+    "nulledbb": null,
     "darkwebmafias": {
       "threads": 788,
       "messages": 5050,
-      "members": 46995
+      "members": 46997
     },
-    "darknetarmy": {
-      "threads": 128748,
-      "messages": 1388109,
-      "members": 261329
-    },
-    "pwnforums.st": null,
-    "nulledbb": null,
     "patched.to": null,
-    "cardforum": null,
+    "pwnforums.st": null,
     "blackhatpakistan": {
       "threads": 1294,
-      "messages": 2811,
-      "members": 4124
+      "messages": 2813,
+      "members": 4127
+    },
+    "cardforum": null,
+    "darknetarmy": {
+      "threads": 129682,
+      "messages": 1391854,
+      "members": 261971
+    },
+    "dublikat": {
+      "threads": 169494,
+      "messages": 791276,
+      "members": 272523
     },
     "voided": null,
     "blackbones": null
@@ -4312,7 +4465,7 @@
     {
       "site": "0x00sec",
       "status": "unreachable",
-      "last_attempt": "2026-12-13T22:43:19.786540+00:00",
+      "last_attempt": "2026-12-14T10:25:26.196218+00:00",
       "last_success": null,
       "posts_discovered": 0,
       "new_records": 0,
@@ -4322,19 +4475,19 @@
     },
     {
       "site": "antichat",
-      "status": "healthy",
-      "last_attempt": "2026-12-13T22:43:19.786540+00:00",
+      "status": "unreachable",
+      "last_attempt": "2026-12-14T10:25:26.196218+00:00",
       "last_success": "2026-12-13T22:43:19.786540+00:00",
-      "posts_discovered": 15,
-      "new_records": 2,
-      "duplicates": 13,
+      "posts_discovered": 0,
+      "new_records": 0,
+      "duplicates": 0,
       "parse_errors": 0,
-      "http_errors": 0
+      "http_errors": 1
     },
     {
       "site": "ascarding",
       "status": "unreachable",
-      "last_attempt": "2026-12-13T22:43:19.786540+00:00",
+      "last_attempt": "2026-12-14T10:25:26.196218+00:00",
       "last_success": "2026-11-30T23:30:52.727180+00:00",
       "posts_discovered": 0,
       "new_records": 0,
@@ -4345,18 +4498,18 @@
     {
       "site": "bdfclub",
       "status": "healthy",
-      "last_attempt": "2026-12-13T22:43:19.786540+00:00",
-      "last_success": "2026-12-13T22:43:19.786540+00:00",
-      "posts_discovered": 9,
-      "new_records": 1,
-      "duplicates": 8,
+      "last_attempt": "2026-12-14T10:25:26.196218+00:00",
+      "last_success": "2026-12-14T10:25:26.196218+00:00",
+      "posts_discovered": 19,
+      "new_records": 6,
+      "duplicates": 13,
       "parse_errors": 0,
       "http_errors": 0
     },
     {
       "site": "bhcforums",
       "status": "unreachable",
-      "last_attempt": "2026-12-13T22:43:19.786540+00:00",
+      "last_attempt": "2026-12-14T10:25:26.196218+00:00",
       "last_success": "2026-12-10T02:09:02.314518+00:00",
       "posts_discovered": 0,
       "new_records": 0,
@@ -4367,7 +4520,7 @@
     {
       "site": "blackbones",
       "status": "unreachable",
-      "last_attempt": "2026-12-13T22:43:19.786540+00:00",
+      "last_attempt": "2026-12-14T10:25:26.196218+00:00",
       "last_success": "2026-12-13T06:59:35.573199+00:00",
       "posts_discovered": 0,
       "new_records": 0,
@@ -4378,41 +4531,41 @@
     {
       "site": "blackhatpakistan",
       "status": "healthy",
-      "last_attempt": "2026-12-13T22:43:19.786540+00:00",
-      "last_success": "2026-12-13T22:43:19.786540+00:00",
+      "last_attempt": "2026-12-14T10:25:26.196218+00:00",
+      "last_success": "2026-12-14T10:25:26.196218+00:00",
       "posts_discovered": 20,
-      "new_records": 2,
-      "duplicates": 18,
+      "new_records": 0,
+      "duplicates": 20,
       "parse_errors": 0,
       "http_errors": 0
     },
     {
       "site": "breachforums",
-      "status": "unreachable",
-      "last_attempt": "2026-12-13T22:43:19.786540+00:00",
-      "last_success": "2026-11-20T22:55:49.098325+00:00",
-      "posts_discovered": 0,
-      "new_records": 0,
+      "status": "healthy",
+      "last_attempt": "2026-12-14T10:25:26.196218+00:00",
+      "last_success": "2026-12-14T10:25:26.196218+00:00",
+      "posts_discovered": 15,
+      "new_records": 15,
       "duplicates": 0,
       "parse_errors": 0,
-      "http_errors": 1
+      "http_errors": 0
     },
     {
       "site": "breachforums-leads",
-      "status": "unreachable",
-      "last_attempt": "2026-12-13T22:43:19.786540+00:00",
-      "last_success": "2026-11-20T22:55:49.098325+00:00",
-      "posts_discovered": 0,
-      "new_records": 0,
+      "status": "healthy",
+      "last_attempt": "2026-12-14T10:25:26.196218+00:00",
+      "last_success": "2026-12-14T10:25:26.196218+00:00",
+      "posts_discovered": 15,
+      "new_records": 15,
       "duplicates": 0,
       "parse_errors": 0,
-      "http_errors": 1
+      "http_errors": 0
     },
     {
       "site": "carders.biz",
       "status": "healthy",
-      "last_attempt": "2026-12-13T22:43:19.786540+00:00",
-      "last_success": "2026-12-13T22:43:19.786540+00:00",
+      "last_attempt": "2026-12-14T10:25:26.196218+00:00",
+      "last_success": "2026-12-14T10:25:26.196218+00:00",
       "posts_discovered": 20,
       "new_records": 0,
       "duplicates": 20,
@@ -4422,8 +4575,8 @@
     {
       "site": "cardforum",
       "status": "healthy",
-      "last_attempt": "2026-12-13T22:43:19.786540+00:00",
-      "last_success": "2026-12-13T22:43:19.786540+00:00",
+      "last_attempt": "2026-12-14T10:25:26.196218+00:00",
+      "last_success": "2026-12-14T10:25:26.196218+00:00",
       "posts_discovered": 30,
       "new_records": 30,
       "duplicates": 0,
@@ -4433,8 +4586,8 @@
     {
       "site": "carding.pw",
       "status": "healthy",
-      "last_attempt": "2026-12-13T22:43:19.786540+00:00",
-      "last_success": "2026-12-13T22:43:19.786540+00:00",
+      "last_attempt": "2026-12-14T10:25:26.196218+00:00",
+      "last_success": "2026-12-14T10:25:26.196218+00:00",
       "posts_discovered": 5,
       "new_records": 0,
       "duplicates": 5,
@@ -4444,7 +4597,7 @@
     {
       "site": "cardinggame",
       "status": "unreachable",
-      "last_attempt": "2026-12-13T22:43:19.786540+00:00",
+      "last_attempt": "2026-12-14T10:25:26.196218+00:00",
       "last_success": null,
       "posts_discovered": 0,
       "new_records": 0,
@@ -4455,7 +4608,7 @@
     {
       "site": "darkforums",
       "status": "unreachable",
-      "last_attempt": "2026-12-13T22:43:19.786540+00:00",
+      "last_attempt": "2026-12-14T10:25:26.196218+00:00",
       "last_success": "2026-12-02T12:11:23.116519+00:00",
       "posts_discovered": 0,
       "new_records": 0,
@@ -4466,7 +4619,7 @@
     {
       "site": "darkforums-leads",
       "status": "unreachable",
-      "last_attempt": "2026-12-13T22:43:19.786540+00:00",
+      "last_attempt": "2026-12-14T10:25:26.196218+00:00",
       "last_success": "2026-12-02T12:11:23.116519+00:00",
       "posts_discovered": 0,
       "new_records": 0,
@@ -4477,8 +4630,8 @@
     {
       "site": "darknetarmy",
       "status": "healthy",
-      "last_attempt": "2026-12-13T22:43:19.786540+00:00",
-      "last_success": "2026-12-13T22:43:19.786540+00:00",
+      "last_attempt": "2026-12-14T10:25:26.196218+00:00",
+      "last_success": "2026-12-14T10:25:26.196218+00:00",
       "posts_discovered": 30,
       "new_records": 30,
       "duplicates": 0,
@@ -4488,8 +4641,8 @@
     {
       "site": "darkwebmafias",
       "status": "healthy",
-      "last_attempt": "2026-12-13T22:43:19.786540+00:00",
-      "last_success": "2026-12-13T22:43:19.786540+00:00",
+      "last_attempt": "2026-12-14T10:25:26.196218+00:00",
+      "last_success": "2026-12-14T10:25:26.196218+00:00",
       "posts_discovered": 5,
       "new_records": 0,
       "duplicates": 5,
@@ -4498,20 +4651,20 @@
     },
     {
       "site": "dublikat",
-      "status": "unreachable",
-      "last_attempt": "2026-12-13T22:43:19.786540+00:00",
-      "last_success": "2026-12-12T17:09:03.465049+00:00",
-      "posts_discovered": 0,
-      "new_records": 0,
-      "duplicates": 0,
+      "status": "healthy",
+      "last_attempt": "2026-12-14T10:25:26.196218+00:00",
+      "last_success": "2026-12-14T10:25:26.196218+00:00",
+      "posts_discovered": 25,
+      "new_records": 18,
+      "duplicates": 7,
       "parse_errors": 0,
-      "http_errors": 1
+      "http_errors": 0
     },
     {
       "site": "forumteam.top",
       "status": "healthy",
-      "last_attempt": "2026-12-13T22:43:19.786540+00:00",
-      "last_success": "2026-12-13T22:43:19.786540+00:00",
+      "last_attempt": "2026-12-14T10:25:26.196218+00:00",
+      "last_success": "2026-12-14T10:25:26.196218+00:00",
       "posts_discovered": 30,
       "new_records": 9,
       "duplicates": 21,
@@ -4521,8 +4674,8 @@
     {
       "site": "leakforum.io",
       "status": "healthy",
-      "last_attempt": "2026-12-13T22:43:19.786540+00:00",
-      "last_success": "2026-12-13T22:43:19.786540+00:00",
+      "last_attempt": "2026-12-14T10:25:26.196218+00:00",
+      "last_success": "2026-12-14T10:25:26.196218+00:00",
       "posts_discovered": 15,
       "new_records": 15,
       "duplicates": 0,
@@ -4531,41 +4684,41 @@
     },
     {
       "site": "leetforums",
-      "status": "healthy",
-      "last_attempt": "2026-12-13T22:43:19.786540+00:00",
+      "status": "unreachable",
+      "last_attempt": "2026-12-14T10:25:26.196218+00:00",
       "last_success": "2026-12-13T22:43:19.786540+00:00",
-      "posts_discovered": 20,
-      "new_records": 4,
-      "duplicates": 16,
+      "posts_discovered": 0,
+      "new_records": 0,
+      "duplicates": 0,
       "parse_errors": 0,
-      "http_errors": 0
+      "http_errors": 1
     },
     {
       "site": "mmgp",
       "status": "healthy",
-      "last_attempt": "2026-12-13T22:43:19.786540+00:00",
-      "last_success": "2026-12-13T22:43:19.786540+00:00",
+      "last_attempt": "2026-12-14T10:25:26.196218+00:00",
+      "last_success": "2026-12-14T10:25:26.196218+00:00",
       "posts_discovered": 20,
-      "new_records": 2,
-      "duplicates": 18,
+      "new_records": 5,
+      "duplicates": 15,
       "parse_errors": 0,
       "http_errors": 0
     },
     {
       "site": "niflheim",
       "status": "healthy",
-      "last_attempt": "2026-12-13T22:43:19.786540+00:00",
-      "last_success": "2026-12-13T22:43:19.786540+00:00",
+      "last_attempt": "2026-12-14T10:25:26.196218+00:00",
+      "last_success": "2026-12-14T10:25:26.196218+00:00",
       "posts_discovered": 30,
-      "new_records": 19,
-      "duplicates": 11,
+      "new_records": 18,
+      "duplicates": 12,
       "parse_errors": 0,
       "http_errors": 0
     },
     {
       "site": "nodo313",
       "status": "unreachable",
-      "last_attempt": "2026-12-13T22:43:19.786540+00:00",
+      "last_attempt": "2026-12-14T10:25:26.196218+00:00",
       "last_success": null,
       "posts_discovered": 0,
       "new_records": 0,
@@ -4576,8 +4729,8 @@
     {
       "site": "nulledbb",
       "status": "healthy",
-      "last_attempt": "2026-12-13T22:43:19.786540+00:00",
-      "last_success": "2026-12-13T22:43:19.786540+00:00",
+      "last_attempt": "2026-12-14T10:25:26.196218+00:00",
+      "last_success": "2026-12-14T10:25:26.196218+00:00",
       "posts_discovered": 15,
       "new_records": 15,
       "duplicates": 0,
@@ -4587,7 +4740,7 @@
     {
       "site": "piratebuhta",
       "status": "unreachable",
-      "last_attempt": "2026-12-13T22:43:19.786540+00:00",
+      "last_attempt": "2026-12-14T10:25:26.196218+00:00",
       "last_success": null,
       "posts_discovered": 0,
       "new_records": 0,
@@ -4598,7 +4751,7 @@
     {
       "site": "probiv",
       "status": "unreachable",
-      "last_attempt": "2026-12-13T22:43:19.786540+00:00",
+      "last_attempt": "2026-12-14T10:25:26.196218+00:00",
       "last_success": "2026-12-10T02:09:02.314518+00:00",
       "posts_discovered": 0,
       "new_records": 0,
@@ -4609,7 +4762,7 @@
     {
       "site": "sinister.ly",
       "status": "unreachable",
-      "last_attempt": "2026-12-13T22:43:19.786540+00:00",
+      "last_attempt": "2026-12-14T10:25:26.196218+00:00",
       "last_success": null,
       "posts_discovered": 0,
       "new_records": 0,
@@ -4620,7 +4773,7 @@
     {
       "site": "spear",
       "status": "unreachable",
-      "last_attempt": "2026-12-13T22:43:19.786540+00:00",
+      "last_attempt": "2026-12-14T10:25:26.196218+00:00",
       "last_success": "2026-11-11T06:54:24.832010+00:00",
       "posts_discovered": 0,
       "new_records": 0,
@@ -4631,19 +4784,19 @@
     {
       "site": "spyhackerz",
       "status": "healthy",
-      "last_attempt": "2026-12-13T22:43:19.786540+00:00",
-      "last_success": "2026-12-13T22:43:19.786540+00:00",
+      "last_attempt": "2026-12-14T10:25:26.196218+00:00",
+      "last_success": "2026-12-14T10:25:26.196218+00:00",
       "posts_discovered": 20,
-      "new_records": 7,
-      "duplicates": 13,
+      "new_records": 9,
+      "duplicates": 11,
       "parse_errors": 0,
       "http_errors": 0
     },
     {
       "site": "toolbase",
       "status": "healthy",
-      "last_attempt": "2026-12-13T22:43:19.786540+00:00",
-      "last_success": "2026-12-13T22:43:19.786540+00:00",
+      "last_attempt": "2026-12-14T10:25:26.196218+00:00",
+      "last_success": "2026-12-14T10:25:26.196218+00:00",
       "posts_discovered": 30,
       "new_records": 0,
       "duplicates": 30,
@@ -4652,31 +4805,31 @@
     },
     {
       "site": "turkhackteam",
-      "status": "unreachable",
-      "last_attempt": "2026-12-13T22:43:19.786540+00:00",
-      "last_success": null,
-      "posts_discovered": 0,
-      "new_records": 0,
+      "status": "healthy",
+      "last_attempt": "2026-12-14T10:25:26.196218+00:00",
+      "last_success": "2026-12-14T10:25:26.196218+00:00",
+      "posts_discovered": 20,
+      "new_records": 20,
       "duplicates": 0,
       "parse_errors": 0,
-      "http_errors": 1
+      "http_errors": 0
     },
     {
       "site": "validmarket",
       "status": "healthy",
-      "last_attempt": "2026-12-13T22:43:19.786540+00:00",
-      "last_success": "2026-12-13T22:43:19.786540+00:00",
+      "last_attempt": "2026-12-14T10:25:26.196218+00:00",
+      "last_success": "2026-12-14T10:25:26.196218+00:00",
       "posts_discovered": 15,
-      "new_records": 6,
-      "duplicates": 9,
+      "new_records": 0,
+      "duplicates": 15,
       "parse_errors": 0,
       "http_errors": 0
     },
     {
       "site": "voided",
       "status": "healthy",
-      "last_attempt": "2026-12-13T22:43:19.786540+00:00",
-      "last_success": "2026-12-13T22:43:19.786540+00:00",
+      "last_attempt": "2026-12-14T10:25:26.196218+00:00",
+      "last_success": "2026-12-14T10:25:26.196218+00:00",
       "posts_discovered": 15,
       "new_records": 15,
       "duplicates": 0,
@@ -4686,22 +4839,22 @@
     {
       "site": "warriors",
       "status": "healthy",
-      "last_attempt": "2026-12-13T22:43:19.786540+00:00",
-      "last_success": "2026-12-13T22:43:19.786540+00:00",
+      "last_attempt": "2026-12-14T10:25:26.196218+00:00",
+      "last_success": "2026-12-14T10:25:26.196218+00:00",
       "posts_discovered": 10,
-      "new_records": 6,
-      "duplicates": 4,
+      "new_records": 9,
+      "duplicates": 1,
       "parse_errors": 0,
       "http_errors": 0
     },
     {
       "site": "xreactor",
       "status": "healthy",
-      "last_attempt": "2026-12-13T22:43:19.786540+00:00",
-      "last_success": "2026-12-13T22:43:19.786540+00:00",
+      "last_attempt": "2026-12-14T10:25:26.196218+00:00",
+      "last_success": "2026-12-14T10:25:26.196218+00:00",
       "posts_discovered": 20,
-      "new_records": 15,
-      "duplicates": 5,
+      "new_records": 18,
+      "duplicates": 2,
       "parse_errors": 0,
       "http_errors": 0
     }
